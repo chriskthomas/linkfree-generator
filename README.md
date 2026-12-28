@@ -14,6 +14,8 @@ After generating your `index.html` file, you can follow the instructions below t
 - Host your website on [Github Pages](./docs/github-pages.md)
 - Host your website on [Netlify](./docs/netlify.md)
 - Host your website on [Vercel](./docs/vercel.md)
+- Host your website on [CloudFlare Pages](./docs/cloudflare-pages.md)
+- Host your website on [HtmlHoster](./docs/html-hoster.md)
 
 This project is supported by:
 
